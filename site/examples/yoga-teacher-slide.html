@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurea Tavorra · Tabela de valores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
+<style>
+@page{size:1600px 900px;margin:0}
+:root{--page-w:1600px;--page-h:900px}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d6;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;line-height:1.38;
+  font-size:calc(var(--u) * var(--base) * var(--scale, 1));box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);overflow-wrap:anywhere}
+.card-head{flex:none}
+.card-body{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:1.6em}
+.card-foot{flex:none}
+.sec{min-width:0}
+.sec-no{display:none}
+.pkgs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:1em;align-items:stretch}
+.pkg{min-width:0;position:relative}
+.pkg-feat,.svc-list{list-style:none}
+.pkg-feat li{position:relative;padding-inline-start:1.3em}
+.pair{display:grid;grid-template-columns:var(--pair);gap:2em;align-items:start}
+.svc{display:flex;align-items:baseline;gap:.6em}
+.svc-main{flex:0 1 auto;min-width:0}
+.svc-name,.svc-note{display:block}
+.svc-dots{display:none}
+.svc-price{flex:none;margin-inline-start:auto;text-align:end;white-space:nowrap}
+.amt{unicode-bidi:isolate}
+.unit,.from{display:inline-block}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8em 2em}
+.term{min-width:0}
+.term-wide{grid-column:1/-1}
+.term ul{list-style:none}
+.card-foot{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em 1.6em}
+.ct{unicode-bidi:isolate}
+.fmt-compact .svc-note,.fmt-compact .term-extra{display:none}
+.fmt-compact .pkg-feat li:nth-child(n+4){display:none}
+.fmt-compact .card-intro{display:none}
+.card:dir(rtl) *{letter-spacing:0!important;text-transform:none!important;font-style:normal!important}
+.orient-landscape .card-body{display:grid;grid-template-columns:var(--lower);grid-template-rows:auto auto;align-content:space-between;gap:1.3em 2.4em}
+.orient-landscape .sec-packages{grid-column:1/-1}
+.orient-landscape .pair{display:contents}
+.orient-landscape .terms{grid-template-columns:minmax(0,1fr)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.preview .zoomed{zoom:.5}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .card{box-shadow:none}
+}
+
+.theme-pastel{color:#241f3b;font-family:"Figtree","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;padding:2.6em 2.8em 2.2em;
+  background:radial-gradient(70% 38% at 4% 0%,#ffcfe2 0,rgba(255,207,226,0) 72%),radial-gradient(60% 40% at 100% 14%,#c9e3ff 0,rgba(201,227,255,0) 72%),radial-gradient(70% 42% at 0% 70%,#e4d6ff 0,rgba(228,214,255,0) 72%),radial-gradient(70% 40% at 100% 100%,#ffe2c4 0,rgba(255,226,196,0) 72%),radial-gradient(60% 34% at 40% 100%,#d2f5e4 0,rgba(210,245,228,0) 72%),#fff7fb}
+.theme-pastel .card-head{margin-bottom:1.4em}
+.theme-pastel .card-kicker{display:inline-flex;align-items:center;gap:.6em;background:#fff;border-radius:99em;padding:.4em 1.1em;font-size:.76em;font-weight:700;letter-spacing:.05em;box-shadow:0 .25em .9em rgba(122,92,170,.14);margin-bottom:.9em}
+.theme-pastel .card-kicker::before{content:"";width:.75em;height:.75em;border-radius:50%;background:linear-gradient(135deg,#ff6fa5 0%,#ffa45c 55%,#ffcf5c 100%)}
+.theme-pastel .card-title{font-family:"Bricolage Grotesque","Figtree","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial,sans-serif;font-weight:800;font-size:3.5em;line-height:.98;letter-spacing:-.035em}
+.theme-pastel .card-doc{display:inline-block;margin-top:.5em;font-family:"Bricolage Grotesque","Figtree","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial,sans-serif;font-weight:700;font-size:1.35em;letter-spacing:-.01em;background:linear-gradient(135deg,#ff6fa5 0%,#ffa45c 55%,#ffcf5c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.theme-pastel .card-intro{font-size:1.04em;line-height:1.5;color:#6a6384;max-width:36em;margin-top:.5em}
+.theme-pastel .card-body{gap:1.5em;padding:.9em;margin:-.9em}
+.theme-pastel .sec-h{display:flex;align-items:center;gap:.6em;font-family:"Bricolage Grotesque","Figtree","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial,sans-serif;font-weight:700;font-size:1.08em;margin-bottom:.8em}
+.theme-pastel .sec-h::before{content:"";width:.6em;height:.6em;border-radius:50%;background:linear-gradient(135deg,#ff6fa5 0%,#ffa45c 55%,#ffcf5c 100%)}
+.theme-pastel .sec-packages .sec-h{margin-bottom:1.2em}
+.theme-pastel .pkgs{gap:1.1em}
+.theme-pastel .pkg{background:rgba(255,255,255,.78);border-radius:1.4em;box-shadow:0 .5em 1.6em rgba(122,92,170,.13),0 0 0 .07em rgba(255,255,255,.9);padding:1.4em 1.2em 1.3em}
+.theme-pastel .pkg.is-hl{background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#ff6fa5 0%,#ffa45c 55%,#ffcf5c 100%) border-box;border:.22em solid transparent;padding:1.2em 1em 1.1em;margin-block:-.5em;box-shadow:0 .8em 2.2em rgba(255,130,120,.28)}
+.theme-pastel .pkg-badge{position:absolute;top:-1.05em;inset-inline-start:50%;transform:translateX(-50%);white-space:nowrap;background:linear-gradient(135deg,#ff6fa5 0%,#ffa45c 55%,#ffcf5c 100%);color:#fff;font-size:.7em;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:.5em 1.2em;border-radius:99em;box-shadow:0 .3em .9em rgba(255,130,120,.4)}
+.theme-pastel .pkg:has(.pkg-badge){padding-top:1.5em}
+.theme-pastel .pkg-name{font-family:"Bricolage Grotesque","Figtree","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial,sans-serif;font-weight:800;font-size:1.4em;letter-spacing:-.02em;line-height:1.1}
+.theme-pastel .pkg-blurb{font-size:.84em;line-height:1.4;color:#6a6384;margin-top:.4em;min-height:2.8em}
+.theme-pastel .pkg-price{margin-top:.8em;line-height:1.05}
+.theme-pastel .pkg-price .amt{font-family:"Bricolage Grotesque","Figtree","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial,sans-serif;font-weight:800;font-size:2.4em;letter-spacing:-.04em;white-space:nowrap}
+.theme-pastel .pkg-price .cur{font-size:.55em;letter-spacing:0;vertical-align:.8em;margin-inline-end:.1em}
+.theme-pastel .pkg-price .from{font-size:.74em;font-weight:700;color:#6a6384;margin-inline-end:.3em}
+.theme-pastel .pkg-price .unit{display:block;font-size:.76em;font-weight:600;color:#6a6384;margin-top:.35em}
+.theme-pastel .pkg-feat{margin-top:1em;font-size:.86em}
+.theme-pastel .pkg-feat li{padding-block:.28em;padding-inline-start:1.7em}
+.theme-pastel .pkg-feat li::before{content:"✓";position:absolute;inset-inline-start:0;top:.34em;width:1.25em;height:1.25em;border-radius:50%;background:linear-gradient(135deg,#ff6fa5 0%,#ffa45c 55%,#ffcf5c 100%);color:#fff;font-size:.72em;font-weight:800;display:grid;place-items:center;line-height:1}
+.theme-pastel .sec-services,.theme-pastel .sec-addons,.theme-pastel .sec-terms{background:rgba(255,255,255,.78);border-radius:1.4em;box-shadow:0 .5em 1.6em rgba(122,92,170,.13),0 0 0 .07em rgba(255,255,255,.9);padding:1.2em 1.4em}
+.theme-pastel .pair{gap:1.2em}
+.theme-pastel .svc{padding:.5em 0;border-bottom:.07em dashed #d8cdee}
+.theme-pastel .svc:last-child{border-bottom:0}
+.theme-pastel .svc-name{font-weight:700;font-size:.96em}
+.theme-pastel .svc-note{font-size:.78em;color:#6a6384;margin-top:.1em}
+.theme-pastel .svc-price .amt{font-family:"Bricolage Grotesque","Figtree","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial,sans-serif;font-weight:800;font-size:1.15em;letter-spacing:-.02em}
+.theme-pastel .svc-price .unit,.theme-pastel .svc-price .from{font-size:.74em;color:#6a6384;font-weight:600}
+.theme-pastel .terms{gap:.9em 1.6em}
+.theme-pastel .term dt{font-size:.7em;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#d2528a;margin-bottom:.15em}
+.theme-pastel .term dd{font-size:.92em;line-height:1.38}
+.theme-pastel .term-notes li{font-size:.9em;padding-block:.1em}
+.theme-pastel .card-foot{margin-top:1.4em;background:#241f3b;color:#fff;border-radius:99em;padding:.9em 1.7em;gap:.3em 1.6em;font-size:.88em;font-weight:600;box-shadow:0 .6em 1.6em rgba(36,31,59,.28)}
+.theme-pastel .foot-h{font-family:"Bricolage Grotesque","Figtree","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial,sans-serif;font-weight:800;font-size:1.1em;margin-inline-end:auto;background:linear-gradient(135deg,#ff6fa5 0%,#ffa45c 55%,#ffcf5c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.theme-pastel.fmt-compact{padding:2.3em 2.5em 2em}
+.theme-pastel.fmt-compact .pkg-blurb{min-height:0}
+.theme-pastel.orient-landscape{padding:1.7em 2.3em 1.5em}
+.theme-pastel.orient-landscape .card-head{display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:2em;margin-bottom:1.1em}
+.theme-pastel.orient-landscape .card-kicker{grid-column:1/-1;justify-self:start}
+.theme-pastel.orient-landscape .card-title{font-size:2.8em}
+.theme-pastel.orient-landscape .card-doc{margin:0}
+.theme-pastel.orient-landscape .sec-services,.theme-pastel.orient-landscape .sec-addons,.theme-pastel.orient-landscape .sec-terms{padding:.9em 1.1em}
+.theme-pastel.orient-landscape .pkg{padding:1.1em 1em}
+.theme-pastel.orient-landscape .pkg-blurb{min-height:0}
+
+</style>
+</head>
+<body>
+<article class="card theme-pastel fmt-compact orient-landscape" style="--w:1600px;--h:900px;--u:16px;--base:1.3;--pair:1.55fr 1fr;--lower:1.5fr 1fr 1.1fr">
+<header class="card-head"><p class="card-kicker" dir="auto">Professora de yoga</p><h1 class="card-title" dir="auto">Aurea Tavorra</h1>
+<p class="card-doc" dir="auto">Tabela de valores</p><p class="card-intro" dir="auto">Aulas lentas, respiração longa e tempo para ficar. Valores de exemplo para uma professora fictícia.</p></header>
+<div class="card-body"><section class="sec sec-packages"><h2 class="sec-h"><span class="sec-no">01</span><span class="sec-t">Pacotes</span></h2><div class="pkgs" style="--n:3"><div class="pkg">
+<h3 class="pkg-name" dir="auto">Aula avulsa</h3>
+<p class="pkg-blurb" dir="auto">Para experimentar sem compromisso.</p><p class="pkg-price"><span class="amt" dir="auto"><span class="cur">R$</span> 90</span> <span class="unit" dir="auto">por aula</span></p>
+<ul class="pkg-feat"><li dir="auto">60 minutos</li><li dir="auto">Tapete e bloco emprestados</li><li dir="auto">Turma de até 8 pessoas</li></ul></div>
+<div class="pkg is-hl">
+<p class="pkg-badge" dir="auto">Preferido</p><h3 class="pkg-name" dir="auto">Mensal</h3>
+<p class="pkg-blurb" dir="auto">Duas aulas por semana, todo mês.</p><p class="pkg-price"><span class="amt" dir="auto"><span class="cur">R$</span> 640</span> <span class="unit" dir="auto">por mês</span></p>
+<ul class="pkg-feat"><li dir="auto">8 aulas por mês</li><li dir="auto">Remarcação sem custo</li><li dir="auto">Roda de respiração aos sábados</li><li dir="auto">Playlist da aula</li></ul></div>
+<div class="pkg">
+<h3 class="pkg-name" dir="auto">Trimestral</h3>
+<p class="pkg-blurb" dir="auto">Três meses para criar o hábito.</p><p class="pkg-price"><span class="amt" dir="auto"><span class="cur">R$</span> 1.680</span> <span class="unit" dir="auto">por trimestre</span></p>
+<ul class="pkg-feat"><li dir="auto">24 aulas</li><li dir="auto">Uma aula particular</li><li dir="auto">Guia de práticas em casa</li></ul></div></div></section>
+<div class="pair"><section class="sec sec-services"><h2 class="sec-h"><span class="sec-no">02</span><span class="sec-t">Serviços</span></h2><ul class="svc-list"><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Aula particular</span><span class="svc-note" dir="auto">Em casa ou on-line</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">R$</span> 220</span> <span class="unit" dir="auto">por aula</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Aula para casal ou dupla</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">R$</span> 280</span> <span class="unit" dir="auto">por aula</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Yoga na empresa</span><span class="svc-note" dir="auto">Turma de até 15 pessoas</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">R$</span> 450</span> <span class="unit" dir="auto">por aula</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Retiro de um dia</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">R$</span> 390</span> <span class="unit" dir="auto">por pessoa</span></span></li></ul></section><section class="sec sec-addons"><h2 class="sec-h"><span class="sec-no">03</span><span class="sec-t">Extras</span></h2><ul class="svc-list"><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Sessão de meditação</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">R$</span> 70</span></span></li><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Óleos e incenso</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">R$</span> 45</span></span></li><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Deslocamento</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">R$</span> 40</span> <span class="unit" dir="auto">por visita</span></span></li></ul></section></div>
+<section class="sec sec-terms"><h2 class="sec-h"><span class="sec-no">04</span><span class="sec-t">Condições</span></h2><dl class="terms"><div class="term term-deposit"><dt>Sinal</dt><dd dir="auto">Pague 30% para reservar a vaga.</dd></div><div class="term term-revisions"><dt>Remarcações</dt><dd dir="auto">Remarque até 12 horas antes.</dd></div><div class="term term-turnaround"><dt>Início</dt><dd dir="auto">As aulas começam na semana seguinte.</dd></div><div class="term term-valid"><dt>Válido até</dt><dd><time datetime="2027-03-31">31 de março de 2027</time></dd></div><div class="term term-extra term-payment"><dt>Pagamento</dt><dd dir="auto">Pix ou cartão, no primeiro dia do mês.</dd></div></dl></section></div>
+<footer class="card-foot"><span class="foot-h" dir="auto">Vamos praticar?</span><span class="ct ct-email" dir="ltr">ola@aurea-tavorra.example.com.br</span><span class="ct ct-phone" dir="ltr">(11) 5550-0128</span><span class="ct ct-handle" dir="ltr">@aurea.example</span><span class="ct ct-location" dir="auto">São Paulo e on-line</span></footer>
+</article>
+<script>(function(){function over(b){return b.scrollHeight>b.clientHeight+1;}function fit(){var bad=0;document.querySelectorAll('.card').forEach(function(c){var b=c.querySelector('.card-body');var s=1.36;c.style.setProperty('--scale',String(s));while(b&&over(b)&&s>0.5){s=Math.round((s-0.02)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

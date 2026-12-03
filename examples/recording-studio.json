@@ -1,0 +1,74 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/ratecard-md/main/schema/ratecard-md.schema.json",
+  "name": "Kupferhall Studio",
+  "role": "Tonstudio in Hamburg",
+  "title": "Preisliste 2027",
+  "intro": "Aufnahme, Mischung und Mastering in einem Raum mit viel Holz. Beispielpreise für ein erfundenes Studio.",
+  "currency": "EUR",
+  "locale": "de-DE",
+  "lang": "de",
+  "theme": "blueprint",
+  "labels": {
+    "rate_card": "Preisliste",
+    "packages": "Pakete",
+    "services": "Einzelleistungen",
+    "addons": "Extras",
+    "terms": "Konditionen",
+    "contact": "Kontakt",
+    "from": "ab",
+    "deposit": "Anzahlung",
+    "revisions": "Korrekturen",
+    "turnaround": "Lieferzeit",
+    "payment": "Zahlung",
+    "cancellation": "Absage",
+    "valid_until": "Gültig bis",
+    "notes": "Hinweise"
+  },
+  "packages": [
+    {
+      "name": "Single",
+      "blurb": "Ein Song, sauber aufgenommen.",
+      "price": 480,
+      "features": ["4 Stunden im Aufnahmeraum", "Tontechniker inklusive", "1 Mischung"]
+    },
+    {
+      "name": "EP-Paket",
+      "blurb": "Vier bis sechs Songs, ein Klang.",
+      "price": 2200,
+      "badge": "Beliebt",
+      "highlight": true,
+      "features": ["3 Tage Aufnahme", "Mischung aller Songs", "Mastering inklusive", "Zwei Korrekturrunden"]
+    },
+    {
+      "name": "Album",
+      "blurb": "Die ganze Band, eine Woche Zeit.",
+      "price": 6400,
+      "features": ["8 Tage Aufnahme", "Mischung und Mastering", "Backline im Haus"]
+    }
+  ],
+  "services": [
+    { "name": "Aufnahme", "note": "Mit Tontechniker", "price": 85, "unit": "pro Stunde" },
+    { "name": "Mischung", "price": 220, "unit": "pro Song" },
+    { "name": "Mastering", "price": 90, "unit": "pro Song" },
+    { "name": "Podcast-Session", "note": "Bis zu vier Mikrofone", "price": 70, "unit": "pro Stunde" },
+    { "name": "Sprachaufnahme", "price": 60, "unit": "pro Stunde" }
+  ],
+  "addons": [
+    { "name": "Schlagzeug-Setup", "price": 60 },
+    { "name": "Studiomusiker", "price": 140, "unit": "pro Tag" },
+    { "name": "Express-Mischung", "price": 120 }
+  ],
+  "terms": {
+    "deposit": "25 % bei Buchung.",
+    "revisions": "Zwei Korrekturrunden pro Song.",
+    "turnaround": "Mischung in 10 Werktagen.",
+    "cancellation": "Kostenlos bis 7 Tage vor dem Termin.",
+    "valid_until": "2027-12-31"
+  },
+  "contact": {
+    "email": "buchung@kupferhall.example.de",
+    "phone": "040 5550 0147",
+    "web": "kupferhall.example.de",
+    "location": "Hamburg-Altona"
+  }
+}

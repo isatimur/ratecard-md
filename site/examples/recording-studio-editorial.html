@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="de" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kupferhall Studio · Preisliste 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700;1,800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d6;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;line-height:1.38;
+  font-size:calc(var(--u) * var(--base) * var(--scale, 1));box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);overflow-wrap:anywhere}
+.card-head{flex:none}
+.card-body{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:1.6em}
+.card-foot{flex:none}
+.sec{min-width:0}
+.sec-no{display:none}
+.pkgs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:1em;align-items:stretch}
+.pkg{min-width:0;position:relative}
+.pkg-feat,.svc-list{list-style:none}
+.pkg-feat li{position:relative;padding-inline-start:1.3em}
+.pair{display:grid;grid-template-columns:var(--pair);gap:2em;align-items:start}
+.svc{display:flex;align-items:baseline;gap:.6em}
+.svc-main{flex:0 1 auto;min-width:0}
+.svc-name,.svc-note{display:block}
+.svc-dots{display:none}
+.svc-price{flex:none;margin-inline-start:auto;text-align:end;white-space:nowrap}
+.amt{unicode-bidi:isolate}
+.unit,.from{display:inline-block}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8em 2em}
+.term{min-width:0}
+.term-wide{grid-column:1/-1}
+.term ul{list-style:none}
+.card-foot{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em 1.6em}
+.ct{unicode-bidi:isolate}
+.fmt-compact .svc-note,.fmt-compact .term-extra{display:none}
+.fmt-compact .pkg-feat li:nth-child(n+4){display:none}
+.fmt-compact .card-intro{display:none}
+.card:dir(rtl) *{letter-spacing:0!important;text-transform:none!important;font-style:normal!important}
+.orient-landscape .card-body{display:grid;grid-template-columns:var(--lower);grid-template-rows:auto auto;align-content:space-between;gap:1.3em 2.4em}
+.orient-landscape .sec-packages{grid-column:1/-1}
+.orient-landscape .pair{display:contents}
+.orient-landscape .terms{grid-template-columns:minmax(0,1fr)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.preview .zoomed{zoom:.5}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .card{box-shadow:none}
+}
+
+.theme-editorial{background:#fff;color:#111111;font-family:"Instrument Sans","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-variant-numeric:lining-nums;padding:2.4em 3.2em 2.2em}
+.theme-editorial .card-head{position:relative;border-top:.5em solid #111111;padding-top:1.1em;margin-bottom:1.5em}
+.theme-editorial .card-head::before{content:"";position:absolute;inset-inline:0;top:.12em;border-top:.09em solid #111111}
+.theme-editorial .card-kicker{font-size:.74em;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#e2362b;margin-bottom:.9em}
+.theme-editorial .card-title{font-family:"Playfair Display","Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",Georgia,serif;font-weight:800;font-style:italic;font-size:3.7em;line-height:.96;letter-spacing:-.025em}
+.theme-editorial .card-doc{font-family:"Playfair Display","Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",Georgia,serif;font-weight:500;font-size:1.3em;margin-top:.5em;color:#111111}
+.theme-editorial .card-intro{font-family:"Playfair Display","Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",Georgia,serif;font-style:italic;font-size:1.08em;line-height:1.45;color:#333;max-width:34em;margin-top:.7em;padding-inline-start:.9em;border-inline-start:.16em solid #e2362b}
+.theme-editorial .card-body{gap:1.7em}
+.theme-editorial .sec-h{display:flex;align-items:baseline;gap:.9em;font-size:.72em;font-weight:700;letter-spacing:.26em;text-transform:uppercase;border-bottom:.09em solid #111111;padding-bottom:.7em;margin-bottom:1.1em}
+.theme-editorial .sec-no{display:inline;font-family:"Playfair Display","Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",Georgia,serif;font-style:italic;font-weight:700;letter-spacing:0;font-size:1.5em;color:#e2362b}
+.theme-editorial .pkgs{gap:0;align-items:stretch}
+.theme-editorial .pkg{padding:.2em 1.3em 1.2em;border-inline-start:.07em solid #111111}
+.theme-editorial .pkg:first-child{border-inline-start:0;padding-inline-start:0}
+.theme-editorial .pkg:last-child{padding-inline-end:0}
+.theme-editorial .pkg.is-hl{background:#111111;color:#fff;border-inline-start:0;padding:1.3em 1.3em 1.4em;margin-top:-.5em}
+.theme-editorial .pkg.is-hl+.pkg{border-inline-start:0}
+.theme-editorial .pkg.is-hl:first-child{padding-inline-start:1.3em}
+.theme-editorial .pkg.is-hl:last-child{padding-inline-end:1.3em}
+.theme-editorial .pkg-badge{display:inline-block;background:#e2362b;color:#fff;font-size:.6em;font-weight:700;letter-spacing:.22em;text-transform:uppercase;padding:.45em .8em;margin-bottom:1em}
+.theme-editorial .pkg-name{font-family:"Playfair Display","Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",Georgia,serif;font-weight:800;font-style:italic;font-size:1.55em;line-height:1.05;letter-spacing:-.01em}
+.theme-editorial .pkg-blurb{font-size:.84em;line-height:1.4;margin-top:.5em;color:#5c5c5c;min-height:2.8em}
+.theme-editorial .pkg.is-hl .pkg-blurb{color:#cfcfcf}
+.theme-editorial .pkg-price{margin-top:.9em;padding-top:.8em;border-top:.07em solid currentColor;line-height:1.05}
+.theme-editorial .pkg-price .amt{font-family:"Playfair Display","Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",Georgia,serif;font-weight:700;font-size:2.55em;letter-spacing:-.04em;white-space:nowrap}
+.theme-editorial .pkg-price .cur{font-size:.5em;letter-spacing:0;vertical-align:.95em;margin-inline-end:.08em;font-weight:500}
+.theme-editorial .pkg-price .from,.theme-editorial .pkg-price .unit{display:block;font-size:.66em;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#5c5c5c;margin-top:.5em}
+.theme-editorial .pkg-price .from{margin:0 0 .3em}
+.theme-editorial .pkg.is-hl .pkg-price .from,.theme-editorial .pkg.is-hl .pkg-price .unit{color:#bdbdbd}
+.theme-editorial .pkg-feat{margin-top:.9em;font-size:.86em}
+.theme-editorial .pkg-feat li{padding-block:.38em;border-top:.05em solid #d4d4d4}
+.theme-editorial .pkg.is-hl .pkg-feat li{border-top-color:#444}
+.theme-editorial .pkg-feat li::before{content:"";position:absolute;inset-inline-start:0;top:.95em;width:.6em;border-top:.14em solid #e2362b}
+.theme-editorial .pair{gap:2.6em}
+.theme-editorial .svc{padding:.46em 0;gap:.5em}
+.theme-editorial .svc-name{font-weight:600;font-size:.98em}
+.theme-editorial .svc-note{font-size:.78em;color:#5c5c5c;margin-top:.1em}
+.theme-editorial .svc-dots{display:block;flex:1 1 1em;min-width:.8em;border-bottom:.1em dotted #8a8a8a;transform:translateY(-.3em)}
+.theme-editorial .svc-price .amt{font-family:"Playfair Display","Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",Georgia,serif;font-weight:700;font-size:1.2em;letter-spacing:-.01em}
+.theme-editorial .svc-price .cur{font-size:.75em;font-weight:500;vertical-align:.12em}
+.theme-editorial .svc-price .unit,.theme-editorial .svc-price .from{font-size:.68em;letter-spacing:.14em;text-transform:uppercase;color:#5c5c5c;font-weight:600}
+.theme-editorial .terms{gap:.9em 2.4em}
+.theme-editorial .term dt{font-size:.66em;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#e2362b;margin-bottom:.25em}
+.theme-editorial .term dd{font-size:.92em;line-height:1.4}
+.theme-editorial .term-notes li{font-size:.9em;padding-block:.15em}
+.theme-editorial .card-foot{margin-top:1.4em;padding-top:.9em;border-top:.09em solid #111111;gap:.3em 2em;font-size:.88em;font-weight:500}
+.theme-editorial .foot-h{font-family:"Playfair Display","Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",Georgia,serif;font-style:italic;font-weight:700;font-size:1.25em;margin-inline-end:auto;color:#e2362b}
+.theme-editorial.fmt-compact{padding:2.2em 2.8em 2em}
+.theme-editorial.fmt-compact .card-title{font-size:3.4em}
+.theme-editorial.fmt-compact .pkg-blurb{min-height:0}
+.theme-editorial.orient-landscape{padding:1.8em 2.6em 1.6em}
+.theme-editorial.orient-landscape .card-head{margin-bottom:1.5em;display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:2em}
+.theme-editorial.orient-landscape .card-kicker{grid-column:1/-1;margin-bottom:.5em}
+.theme-editorial.orient-landscape .card-title{font-size:3em}
+.theme-editorial.orient-landscape .card-doc{margin:0}
+.theme-editorial.orient-landscape .pkg-blurb{min-height:0}
+
+</style>
+</head>
+<body>
+<article class="card theme-editorial fmt-page orient-portrait" style="--w:210mm;--h:297mm;--u:2.1mm;--base:1.6;--pair:1.55fr 1fr;--lower:1.5fr 1fr 1.1fr">
+<header class="card-head"><p class="card-kicker" dir="auto">Tonstudio in Hamburg</p><h1 class="card-title" dir="auto">Kupferhall Studio</h1>
+<p class="card-doc" dir="auto">Preisliste 2027</p><p class="card-intro" dir="auto">Aufnahme, Mischung und Mastering in einem Raum mit viel Holz. Beispielpreise für ein erfundenes Studio.</p></header>
+<div class="card-body"><section class="sec sec-packages"><h2 class="sec-h"><span class="sec-no">01</span><span class="sec-t">Pakete</span></h2><div class="pkgs" style="--n:3"><div class="pkg">
+<h3 class="pkg-name" dir="auto">Single</h3>
+<p class="pkg-blurb" dir="auto">Ein Song, sauber aufgenommen.</p><p class="pkg-price"><span class="amt" dir="auto">480 <span class="cur">€</span></span></p>
+<ul class="pkg-feat"><li dir="auto">4 Stunden im Aufnahmeraum</li><li dir="auto">Tontechniker inklusive</li><li dir="auto">1 Mischung</li></ul></div>
+<div class="pkg is-hl">
+<p class="pkg-badge" dir="auto">Beliebt</p><h3 class="pkg-name" dir="auto">EP-Paket</h3>
+<p class="pkg-blurb" dir="auto">Vier bis sechs Songs, ein Klang.</p><p class="pkg-price"><span class="amt" dir="auto">2.200 <span class="cur">€</span></span></p>
+<ul class="pkg-feat"><li dir="auto">3 Tage Aufnahme</li><li dir="auto">Mischung aller Songs</li><li dir="auto">Mastering inklusive</li><li dir="auto">Zwei Korrekturrunden</li></ul></div>
+<div class="pkg">
+<h3 class="pkg-name" dir="auto">Album</h3>
+<p class="pkg-blurb" dir="auto">Die ganze Band, eine Woche Zeit.</p><p class="pkg-price"><span class="amt" dir="auto">6.400 <span class="cur">€</span></span></p>
+<ul class="pkg-feat"><li dir="auto">8 Tage Aufnahme</li><li dir="auto">Mischung und Mastering</li><li dir="auto">Backline im Haus</li></ul></div></div></section>
+<div class="pair"><section class="sec sec-services"><h2 class="sec-h"><span class="sec-no">02</span><span class="sec-t">Einzelleistungen</span></h2><ul class="svc-list"><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Aufnahme</span><span class="svc-note" dir="auto">Mit Tontechniker</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">85 <span class="cur">€</span></span> <span class="unit" dir="auto">pro Stunde</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Mischung</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">220 <span class="cur">€</span></span> <span class="unit" dir="auto">pro Song</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Mastering</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">90 <span class="cur">€</span></span> <span class="unit" dir="auto">pro Song</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Podcast-Session</span><span class="svc-note" dir="auto">Bis zu vier Mikrofone</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">70 <span class="cur">€</span></span> <span class="unit" dir="auto">pro Stunde</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Sprachaufnahme</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">60 <span class="cur">€</span></span> <span class="unit" dir="auto">pro Stunde</span></span></li></ul></section><section class="sec sec-addons"><h2 class="sec-h"><span class="sec-no">03</span><span class="sec-t">Extras</span></h2><ul class="svc-list"><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Schlagzeug-Setup</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">60 <span class="cur">€</span></span></span></li><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Studiomusiker</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">140 <span class="cur">€</span></span> <span class="unit" dir="auto">pro Tag</span></span></li><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Express-Mischung</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">120 <span class="cur">€</span></span></span></li></ul></section></div>
+<section class="sec sec-terms"><h2 class="sec-h"><span class="sec-no">04</span><span class="sec-t">Konditionen</span></h2><dl class="terms"><div class="term term-deposit"><dt>Anzahlung</dt><dd dir="auto">25 % bei Buchung.</dd></div><div class="term term-revisions"><dt>Korrekturen</dt><dd dir="auto">Zwei Korrekturrunden pro Song.</dd></div><div class="term term-turnaround"><dt>Lieferzeit</dt><dd dir="auto">Mischung in 10 Werktagen.</dd></div><div class="term term-valid"><dt>Gültig bis</dt><dd><time datetime="2027-12-31">31. Dezember 2027</time></dd></div><div class="term term-extra term-cancellation"><dt>Absage</dt><dd dir="auto">Kostenlos bis 7 Tage vor dem Termin.</dd></div></dl></section></div>
+<footer class="card-foot"><span class="foot-h" dir="auto">Kontakt</span><span class="ct ct-email" dir="ltr">buchung@kupferhall.example.de</span><span class="ct ct-phone" dir="ltr">040 5550 0147</span><span class="ct ct-web" dir="ltr">kupferhall.example.de</span><span class="ct ct-location" dir="auto">Hamburg-Altona</span></footer>
+</article>
+<script>(function(){function over(b){return b.scrollHeight>b.clientHeight+1;}function fit(){var bad=0;document.querySelectorAll('.card').forEach(function(c){var b=c.querySelector('.card-body');var s=1.36;c.style.setProperty('--scale',String(s));while(b&&over(b)&&s>0.5){s=Math.round((s-0.02)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

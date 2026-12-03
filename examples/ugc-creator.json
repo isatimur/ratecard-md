@@ -1,0 +1,56 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/ratecard-md/main/schema/ratecard-md.schema.json",
+  "name": "Jules Wren-Okafor",
+  "role": "UGC creator",
+  "title": "Brand rates 2027",
+  "intro": "Honest, well-lit videos that look like a friend made them. Sample prices for a fictional creator.",
+  "currency": "AUD",
+  "locale": "en-AU",
+  "lang": "en-AU",
+  "theme": "sticker",
+  "packages": [
+    {
+      "name": "Starter",
+      "blurb": "One clean clip to test the waters.",
+      "price": 280,
+      "features": ["1 video, up to 30 seconds", "Hook and captions", "Delivered in 5 days"]
+    },
+    {
+      "name": "Trio",
+      "blurb": "Three angles of the same product.",
+      "price": 720,
+      "badge": "Fan favourite",
+      "highlight": true,
+      "features": ["3 videos, up to 30 seconds", "3 different hooks", "Raw footage included", "Delivered in 7 days"]
+    },
+    {
+      "name": "Monthly",
+      "blurb": "A fresh batch every month.",
+      "price": 1900,
+      "unit": "per month",
+      "features": ["8 videos a month", "A shared content plan", "Priority turnaround"]
+    }
+  ],
+  "services": [
+    { "name": "Unboxing video", "note": "Up to 45 seconds", "price": 340, "unit": "per video" },
+    { "name": "Talking-head review", "price": 380, "unit": "per video" },
+    { "name": "Photo set", "note": "10 product photos", "price": 220, "unit": "per set" },
+    { "name": "Whitelisting", "note": "Run ads from my handle", "price": 150, "unit": "per month" }
+  ],
+  "addons": [
+    { "name": "Extra hook", "price": 45 },
+    { "name": "Usage rights", "note": "90 days of paid ads", "price": 120 },
+    { "name": "Rush, 48 hours", "price": 90 }
+  ],
+  "terms": {
+    "deposit": "50% up front, 50% on approval.",
+    "revisions": "One free re-edit per video.",
+    "turnaround": "5 working days after your product arrives.",
+    "valid_until": "2027-09-30"
+  },
+  "contact": {
+    "email": "hi@jules-wren.example.com",
+    "handle": "@jules.makes.example",
+    "web": "jules-wren.example.com"
+  }
+}

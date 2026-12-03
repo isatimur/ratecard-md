@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/ratecard-md/main/schema/ratecard-md.schema.json",
+  "name": "Tomasz Kerrigan",
+  "role": "Freelance copywriter",
+  "title": "Rates, spring 2027",
+  "intro": "Plain words for software, food and travel brands. Sample prices for a fictional writer.",
+  "currency": "USD",
+  "locale": "en-US",
+  "lang": "en-US",
+  "theme": "editorial",
+  "packages": [
+    {
+      "name": "Page",
+      "blurb": "One page that does one job well.",
+      "price": 650,
+      "unit": "per page",
+      "features": ["Up to 600 words", "One round of edits", "Delivered in 5 days"]
+    },
+    {
+      "name": "Launch",
+      "blurb": "A site with a story behind it.",
+      "price": 2400,
+      "badge": "Most booked",
+      "highlight": true,
+      "features": ["Home plus 4 pages", "Voice and tone notes", "Two rounds of edits", "Delivered in 3 weeks"]
+    },
+    {
+      "name": "Retainer",
+      "blurb": "A steady voice, month after month.",
+      "price": 3800,
+      "unit": "per month",
+      "features": ["Up to 8 pieces", "Weekly check-in call", "Unused words roll over"]
+    }
+  ],
+  "services": [
+    { "name": "Blog article", "note": "800 to 1,200 words", "price": 420, "unit": "per article" },
+    { "name": "Email sequence", "note": "Five emails", "price": 1100, "unit": "per sequence" },
+    { "name": "Product description", "price": 0.28, "unit": "per word" },
+    { "name": "Editing and rewrites", "price": 85, "unit": "per hour" },
+    { "name": "Strategy workshop", "note": "Half day, remote", "price": 900, "unit": "per session" }
+  ],
+  "addons": [
+    { "name": "Rush delivery", "note": "Under 48 hours", "price": 150, "unit": "per project" },
+    { "name": "Extra edit round", "price": 120 },
+    { "name": "Research interview", "price": 150, "unit": "per call" }
+  ],
+  "terms": {
+    "deposit": "50% to start, 50% on delivery.",
+    "revisions": "Two rounds are included.",
+    "turnaround": "First draft within 5 working days.",
+    "payment": "Invoices are due in 14 days.",
+    "valid_until": "2027-05-31"
+  },
+  "contact": {
+    "email": "write@tomasz-kerrigan.example.com",
+    "phone": "(555) 010-0173",
+    "web": "tomasz-kerrigan.example.com"
+  }
+}

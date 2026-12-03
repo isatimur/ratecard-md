@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/ratecard-md/main/schema/ratecard-md.schema.json",
+  "name": "ليلى الفارس",
+  "role": "مترجمة مستقلة",
+  "title": "قائمة الأسعار",
+  "intro": "ترجمة دقيقة بين العربية والإنجليزية. أسعار تجريبية لمترجمة خيالية.",
+  "currency": "AED",
+  "locale": "ar-AE",
+  "lang": "ar",
+  "theme": "editorial",
+  "labels": {
+    "rate_card": "قائمة الأسعار",
+    "packages": "الباقات",
+    "services": "الخدمات",
+    "addons": "إضافات",
+    "terms": "الشروط",
+    "contact": "تواصل معي",
+    "from": "من",
+    "deposit": "الدفعة المقدمة",
+    "revisions": "التعديلات",
+    "turnaround": "مدة التسليم",
+    "payment": "الدفع",
+    "cancellation": "الإلغاء",
+    "valid_until": "صالحة حتى",
+    "notes": "ملاحظات"
+  },
+  "packages": [
+    {
+      "name": "مستند قصير",
+      "blurb": "رسالة أو شهادة أو صفحة واحدة.",
+      "price": 180,
+      "features": ["حتى ٥٠٠ كلمة", "مراجعة واحدة", "التسليم خلال يومين"]
+    },
+    {
+      "name": "تقرير",
+      "blurb": "تقرير أو عرض تقديمي كامل.",
+      "price": 650,
+      "badge": "الأكثر طلبا",
+      "highlight": true,
+      "features": ["حتى ٣٠٠٠ كلمة", "مراجعتان", "تدقيق لغوي", "التسليم خلال ٥ أيام"]
+    },
+    {
+      "name": "كتاب",
+      "blurb": "مشروع طويل على مراحل.",
+      "price": 4200,
+      "features": ["حتى ٢٥ ألف كلمة", "تسليم كل فصل", "جلسة متابعة أسبوعية"]
+    }
+  ],
+  "services": [
+    { "name": "ترجمة عامة", "price": 0.35, "unit": "للكلمة" },
+    { "name": "ترجمة قانونية", "note": "مع ختم المترجم", "price": 0.55, "unit": "للكلمة" },
+    { "name": "تدقيق لغوي", "price": 120, "unit": "للساعة" },
+    { "name": "ترجمة فورية", "note": "اجتماع عن بعد", "price": 400, "unit": "للساعة" }
+  ],
+  "addons": [
+    { "name": "تسليم عاجل", "price": 100 },
+    { "name": "نسخة مطبوعة", "price": 60 }
+  ],
+  "terms": {
+    "deposit": "٥٠٪ عند بدء العمل.",
+    "revisions": "تعديلان مجانيان.",
+    "turnaround": "حسب حجم المستند.",
+    "valid_until": "2027-08-31"
+  },
+  "contact": {
+    "email": "layla@layla-alfares.example.com",
+    "phone": "050 555 0139",
+    "location": "دبي"
+  }
+}

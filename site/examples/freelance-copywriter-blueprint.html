@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-US" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tomasz Kerrigan · Rates, spring 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d6;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;line-height:1.38;
+  font-size:calc(var(--u) * var(--base) * var(--scale, 1));box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);overflow-wrap:anywhere}
+.card-head{flex:none}
+.card-body{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:1.6em}
+.card-foot{flex:none}
+.sec{min-width:0}
+.sec-no{display:none}
+.pkgs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:1em;align-items:stretch}
+.pkg{min-width:0;position:relative}
+.pkg-feat,.svc-list{list-style:none}
+.pkg-feat li{position:relative;padding-inline-start:1.3em}
+.pair{display:grid;grid-template-columns:var(--pair);gap:2em;align-items:start}
+.svc{display:flex;align-items:baseline;gap:.6em}
+.svc-main{flex:0 1 auto;min-width:0}
+.svc-name,.svc-note{display:block}
+.svc-dots{display:none}
+.svc-price{flex:none;margin-inline-start:auto;text-align:end;white-space:nowrap}
+.amt{unicode-bidi:isolate}
+.unit,.from{display:inline-block}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8em 2em}
+.term{min-width:0}
+.term-wide{grid-column:1/-1}
+.term ul{list-style:none}
+.card-foot{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em 1.6em}
+.ct{unicode-bidi:isolate}
+.fmt-compact .svc-note,.fmt-compact .term-extra{display:none}
+.fmt-compact .pkg-feat li:nth-child(n+4){display:none}
+.fmt-compact .card-intro{display:none}
+.card:dir(rtl) *{letter-spacing:0!important;text-transform:none!important;font-style:normal!important}
+.orient-landscape .card-body{display:grid;grid-template-columns:var(--lower);grid-template-rows:auto auto;align-content:space-between;gap:1.3em 2.4em}
+.orient-landscape .sec-packages{grid-column:1/-1}
+.orient-landscape .pair{display:contents}
+.orient-landscape .terms{grid-template-columns:minmax(0,1fr)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.preview .zoomed{zoom:.5}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .card{box-shadow:none}
+}
+
+.theme-blueprint{background-color:#f3f3f1;color:#0d0d0d;font-family:"IBM Plex Mono","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",ui-monospace,Menlo,monospace;padding:2.7em 2.9em 2.5em;
+  background-image:linear-gradient(rgba(13,13,13,.07) .07em,transparent .07em),linear-gradient(90deg,rgba(13,13,13,.07) .07em,transparent .07em);background-size:2.2em 2.2em;background-position:1.1em 1.1em}
+.theme-blueprint::after{content:"";position:absolute;inset:1.15em;border:.1em solid #0d0d0d;pointer-events:none}
+.theme-blueprint .card-head{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"k doc" "t doc" "i i";column-gap:1.6em;padding-bottom:1.3em;margin-bottom:1.4em;border-bottom:.1em solid #0d0d0d}
+.theme-blueprint .card-kicker{grid-area:k;font-size:.7em;letter-spacing:.24em;text-transform:uppercase;font-weight:500;margin-bottom:1em;display:flex;align-items:center;gap:.8em}
+.theme-blueprint .card-kicker::before{content:"";width:.7em;height:.7em;background:#0d0d0d}
+.theme-blueprint .card-title{grid-area:t;font-family:"Space Grotesk","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:500;font-size:3.5em;line-height:.95;letter-spacing:-.045em;text-transform:uppercase}
+.theme-blueprint .card-doc{grid-area:doc;align-self:start;border:.1em solid #0d0d0d;background:#f3f3f1;padding:.75em 1.1em;font-size:.72em;font-weight:600;letter-spacing:.18em;text-transform:uppercase;text-align:center}
+.theme-blueprint .card-intro{grid-area:i;font-size:.82em;line-height:1.6;color:#333;max-width:46em;margin-top:1.1em}
+.theme-blueprint .card-body{gap:1.5em}
+.theme-blueprint .sec-h{display:flex;align-items:center;gap:.8em;font-size:.7em;font-weight:600;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1em}
+.theme-blueprint .sec-no{display:inline-block;border:.1em solid #0d0d0d;padding:.15em .55em;letter-spacing:.08em;background:#f3f3f1}
+.theme-blueprint .sec-h::after{content:"";flex:1;border-top:.1em solid #0d0d0d}
+.theme-blueprint .pkgs{counter-reset:tier;gap:0;border:.1em solid #0d0d0d;background:#f3f3f1}
+.theme-blueprint .pkg{counter-increment:tier;padding:1.2em 1.1em 1.2em;border-inline-start:.1em solid #0d0d0d}
+.theme-blueprint .pkg:first-child{border-inline-start:0}
+.theme-blueprint .pkg::before{content:counter(tier,upper-alpha);display:inline-grid;place-items:center;width:1.9em;height:1.9em;border:.1em solid currentColor;border-radius:50%;font-size:.74em;font-weight:600;margin-bottom:1.1em}
+.theme-blueprint .pkg.is-hl{background:#0d0d0d;color:#f3f3f1}
+.theme-blueprint .pkg-badge{position:absolute;top:1.1em;inset-inline-end:1em;font-size:.58em;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:#f3f3f1;color:#0d0d0d;padding:.4em .7em}
+.theme-blueprint .pkg-name{font-family:"Space Grotesk","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:600;font-size:1.25em;letter-spacing:-.01em;text-transform:uppercase;line-height:1.1}
+.theme-blueprint .pkg-blurb{font-size:.76em;line-height:1.55;margin-top:.6em;color:#555555;min-height:3.1em}
+.theme-blueprint .pkg.is-hl .pkg-blurb{color:#c8c8c5}
+.theme-blueprint .pkg-price{margin-top:.9em;padding-top:.8em;border-top:.1em solid currentColor;line-height:1.05}
+.theme-blueprint .pkg-price .amt{font-family:"Space Grotesk","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:500;font-size:2.3em;letter-spacing:-.05em;white-space:nowrap}
+.theme-blueprint .pkg-price .cur{font-size:.5em;letter-spacing:0;vertical-align:.95em;margin-inline-end:.1em}
+.theme-blueprint .pkg-price .from,.theme-blueprint .pkg-price .unit{display:block;font-size:.66em;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-top:.55em}
+.theme-blueprint .pkg-price .from{margin:0 0 .35em}
+.theme-blueprint .pkg-feat{margin-top:.9em;font-size:.76em;line-height:1.5}
+.theme-blueprint .pkg-feat li{padding-block:.3em;padding-inline-start:1.5em}
+.theme-blueprint .pkg-feat li::before{content:"+";position:absolute;inset-inline-start:0;font-weight:600}
+.theme-blueprint .pair{gap:1.6em}
+.theme-blueprint .svc-list{border-top:.1em solid #0d0d0d}
+.theme-blueprint .svc{padding:.5em 0;border-bottom:.06em solid rgba(13,13,13,.35)}
+.theme-blueprint .svc-name{font-size:.82em;font-weight:500;line-height:1.35}
+.theme-blueprint .svc-note{font-size:.68em;color:#555555;margin-top:.15em}
+.theme-blueprint .svc-price .amt{font-family:"Space Grotesk","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:600;font-size:1.1em;letter-spacing:-.02em}
+.theme-blueprint .svc-price .unit,.theme-blueprint .svc-price .from{font-size:.62em;letter-spacing:.1em;text-transform:uppercase;color:#555555}
+.theme-blueprint .terms{gap:0;border:.1em solid #0d0d0d;overflow:hidden;background:#f3f3f1}
+.theme-blueprint .term{box-shadow:0 0 0 .04em #0d0d0d;padding:.75em .95em}
+.theme-blueprint .term dt{font-size:.6em;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#555555;margin-bottom:.35em}
+.theme-blueprint .term dd{font-size:.8em;line-height:1.45}
+.theme-blueprint .term-notes li{padding-block:.1em}
+.theme-blueprint .card-foot{margin-top:1.4em;padding-top:1em;border-top:.1em solid #0d0d0d;font-size:.78em;gap:.4em 2.2em}
+.theme-blueprint .foot-h{width:100%;font-size:.86em;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin-bottom:.2em}
+.theme-blueprint.fmt-compact{padding:2.5em 2.7em 2.3em}
+.theme-blueprint.fmt-compact .pkg-blurb{min-height:0}
+.theme-blueprint.orient-landscape{padding:2.1em 2.5em 1.9em}
+.theme-blueprint.orient-landscape::after{inset:.9em}
+.theme-blueprint.orient-landscape .card-head{padding-bottom:.9em;margin-bottom:1em}
+.theme-blueprint.orient-landscape .card-kicker{margin-bottom:.5em}
+.theme-blueprint.orient-landscape .card-title{font-size:2.7em}
+.theme-blueprint.orient-landscape .pkg{padding:.9em 1em}
+.theme-blueprint.orient-landscape .pkg::before{margin-bottom:.6em}
+.theme-blueprint.orient-landscape .pkg-blurb{min-height:0}
+.theme-blueprint.orient-landscape .foot-h{width:auto;margin:0}
+
+</style>
+</head>
+<body>
+<article class="card theme-blueprint fmt-page orient-portrait" style="--w:210mm;--h:297mm;--u:2.1mm;--base:1.6;--pair:1.55fr 1fr;--lower:1.5fr 1fr 1.1fr">
+<header class="card-head"><p class="card-kicker" dir="auto">Freelance copywriter</p><h1 class="card-title" dir="auto">Tomasz Kerrigan</h1>
+<p class="card-doc" dir="auto">Rates, spring 2027</p><p class="card-intro" dir="auto">Plain words for software, food and travel brands. Sample prices for a fictional writer.</p></header>
+<div class="card-body"><section class="sec sec-packages"><h2 class="sec-h"><span class="sec-no">01</span><span class="sec-t">Packages</span></h2><div class="pkgs" style="--n:3"><div class="pkg">
+<h3 class="pkg-name" dir="auto">Page</h3>
+<p class="pkg-blurb" dir="auto">One page that does one job well.</p><p class="pkg-price"><span class="amt" dir="auto"><span class="cur">$</span>650</span> <span class="unit" dir="auto">per page</span></p>
+<ul class="pkg-feat"><li dir="auto">Up to 600 words</li><li dir="auto">One round of edits</li><li dir="auto">Delivered in 5 days</li></ul></div>
+<div class="pkg is-hl">
+<p class="pkg-badge" dir="auto">Most booked</p><h3 class="pkg-name" dir="auto">Launch</h3>
+<p class="pkg-blurb" dir="auto">A site with a story behind it.</p><p class="pkg-price"><span class="amt" dir="auto"><span class="cur">$</span>2,400</span></p>
+<ul class="pkg-feat"><li dir="auto">Home plus 4 pages</li><li dir="auto">Voice and tone notes</li><li dir="auto">Two rounds of edits</li><li dir="auto">Delivered in 3 weeks</li></ul></div>
+<div class="pkg">
+<h3 class="pkg-name" dir="auto">Retainer</h3>
+<p class="pkg-blurb" dir="auto">A steady voice, month after month.</p><p class="pkg-price"><span class="amt" dir="auto"><span class="cur">$</span>3,800</span> <span class="unit" dir="auto">per month</span></p>
+<ul class="pkg-feat"><li dir="auto">Up to 8 pieces</li><li dir="auto">Weekly check-in call</li><li dir="auto">Unused words roll over</li></ul></div></div></section>
+<div class="pair"><section class="sec sec-services"><h2 class="sec-h"><span class="sec-no">02</span><span class="sec-t">Services</span></h2><ul class="svc-list"><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Blog article</span><span class="svc-note" dir="auto">800 to 1,200 words</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>420</span> <span class="unit" dir="auto">per article</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Email sequence</span><span class="svc-note" dir="auto">Five emails</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>1,100</span> <span class="unit" dir="auto">per sequence</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Product description</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>0.28</span> <span class="unit" dir="auto">per word</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Editing and rewrites</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>85</span> <span class="unit" dir="auto">per hour</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Strategy workshop</span><span class="svc-note" dir="auto">Half day, remote</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>900</span> <span class="unit" dir="auto">per session</span></span></li></ul></section><section class="sec sec-addons"><h2 class="sec-h"><span class="sec-no">03</span><span class="sec-t">Add-ons</span></h2><ul class="svc-list"><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Rush delivery</span><span class="svc-note" dir="auto">Under 48 hours</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>150</span> <span class="unit" dir="auto">per project</span></span></li><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Extra edit round</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>120</span></span></li><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Research interview</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>150</span> <span class="unit" dir="auto">per call</span></span></li></ul></section></div>
+<section class="sec sec-terms"><h2 class="sec-h"><span class="sec-no">04</span><span class="sec-t">Terms</span></h2><dl class="terms"><div class="term term-deposit"><dt>Deposit</dt><dd dir="auto">50% to start, 50% on delivery.</dd></div><div class="term term-revisions"><dt>Revisions</dt><dd dir="auto">Two rounds are included.</dd></div><div class="term term-turnaround"><dt>Turnaround</dt><dd dir="auto">First draft within 5 working days.</dd></div><div class="term term-valid"><dt>Valid until</dt><dd><time datetime="2027-05-31">May 31, 2027</time></dd></div><div class="term term-extra term-payment"><dt>Payment</dt><dd dir="auto">Invoices are due in 14 days.</dd></div></dl></section></div>
+<footer class="card-foot"><span class="foot-h" dir="auto">Get in touch</span><span class="ct ct-email" dir="ltr">write@tomasz-kerrigan.example.com</span><span class="ct ct-phone" dir="ltr">(555) 010-0173</span><span class="ct ct-web" dir="ltr">tomasz-kerrigan.example.com</span></footer>
+</article>
+<script>(function(){function over(b){return b.scrollHeight>b.clientHeight+1;}function fit(){var bad=0;document.querySelectorAll('.card').forEach(function(c){var b=c.querySelector('.card-body');var s=1.36;c.style.setProperty('--scale',String(s));while(b&&over(b)&&s>0.5){s=Math.round((s-0.02)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ratecard-md",
+  "displayName": "Rate Card",
+  "version": "0.1.0",
+  "description": "Turn a short JSON file into a rate card that makes your prices look considered. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/ratecard-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/ratecard-md/",
+  "repository": "https://github.com/isatimur/ratecard-md",
+  "license": "MIT",
+  "keywords": ["rate-card", "pricing", "freelance", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

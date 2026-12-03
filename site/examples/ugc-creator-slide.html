@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en-AU" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jules Wren-Okafor · Brand rates 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&amp;family=Nunito:wght@600;700;800;900&amp;display=swap">
+<style>
+@page{size:1600px 900px;margin:0}
+:root{--page-w:1600px;--page-h:900px}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d6;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;line-height:1.38;
+  font-size:calc(var(--u) * var(--base) * var(--scale, 1));box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);overflow-wrap:anywhere}
+.card-head{flex:none}
+.card-body{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:1.6em}
+.card-foot{flex:none}
+.sec{min-width:0}
+.sec-no{display:none}
+.pkgs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:1em;align-items:stretch}
+.pkg{min-width:0;position:relative}
+.pkg-feat,.svc-list{list-style:none}
+.pkg-feat li{position:relative;padding-inline-start:1.3em}
+.pair{display:grid;grid-template-columns:var(--pair);gap:2em;align-items:start}
+.svc{display:flex;align-items:baseline;gap:.6em}
+.svc-main{flex:0 1 auto;min-width:0}
+.svc-name,.svc-note{display:block}
+.svc-dots{display:none}
+.svc-price{flex:none;margin-inline-start:auto;text-align:end;white-space:nowrap}
+.amt{unicode-bidi:isolate}
+.unit,.from{display:inline-block}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8em 2em}
+.term{min-width:0}
+.term-wide{grid-column:1/-1}
+.term ul{list-style:none}
+.card-foot{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em 1.6em}
+.ct{unicode-bidi:isolate}
+.fmt-compact .svc-note,.fmt-compact .term-extra{display:none}
+.fmt-compact .pkg-feat li:nth-child(n+4){display:none}
+.fmt-compact .card-intro{display:none}
+.card:dir(rtl) *{letter-spacing:0!important;text-transform:none!important;font-style:normal!important}
+.orient-landscape .card-body{display:grid;grid-template-columns:var(--lower);grid-template-rows:auto auto;align-content:space-between;gap:1.3em 2.4em}
+.orient-landscape .sec-packages{grid-column:1/-1}
+.orient-landscape .pair{display:contents}
+.orient-landscape .terms{grid-template-columns:minmax(0,1fr)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.preview .zoomed{zoom:.5}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .card{box-shadow:none}
+}
+
+.theme-sticker{background:radial-gradient(rgba(255,255,255,.55) .14em,transparent .15em) 0 0/1.5em 1.5em,#7cc8ff;color:#16120f;font-family:"Nunito","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:700;padding:2.5em 2.8em 2.2em}
+.theme-sticker .card-head{margin-bottom:1.7em}
+.theme-sticker .card-kicker{display:inline-block;background:#16120f;color:#ffdf3d;font-weight:900;font-size:.78em;letter-spacing:.1em;text-transform:uppercase;padding:.45em 1.1em;border-radius:99em;transform:rotate(-2deg);margin-bottom:.8em}
+.theme-sticker .card-title{font-family:"Bagel Fat One","Nunito","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial Rounded MT Bold,Arial,sans-serif;font-weight:400;font-size:3.7em;line-height:.98;color:#ffdf3d;-webkit-text-stroke:.075em #16120f;paint-order:stroke fill;text-shadow:.06em .08em 0 #16120f;letter-spacing:.01em}
+.theme-sticker .card-doc{display:inline-block;margin-top:.7em;background:#ff6fae;border:.16em solid #16120f;border-radius:1.2em;box-shadow:.3em .34em 0 #16120f;border-radius:.7em;box-shadow:.2em .22em 0 #16120f;padding:.3em .9em;font-family:"Bagel Fat One","Nunito","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial Rounded MT Bold,Arial,sans-serif;font-weight:400;font-size:1.25em;transform:rotate(1.5deg)}
+.theme-sticker .card-intro{display:block;width:fit-content;background:#fff;border:.16em solid #16120f;border-radius:1.2em;box-shadow:.3em .34em 0 #16120f;border-radius:1em;box-shadow:.2em .22em 0 #16120f;padding:.65em 1.1em;font-size:.96em;line-height:1.4;max-width:34em;margin-top:1em}
+.theme-sticker .card-body{gap:1.6em;padding:.6em .8em .8em;margin:-.6em -.8em -.8em}
+.theme-sticker .sec-h{display:flex;align-items:center;gap:.6em;font-family:"Bagel Fat One","Nunito","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial Rounded MT Bold,Arial,sans-serif;font-weight:400;font-size:1.25em;margin-bottom:.7em}
+.theme-sticker .sec-no{display:inline-grid;place-items:center;min-width:1.7em;height:1.7em;background:#ffdf3d;border:.14em solid #16120f;border-radius:50%;font-family:"Nunito","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:900;font-size:.62em}
+.theme-sticker .sec-packages .sec-h{margin-bottom:1.1em}
+.theme-sticker .pkgs{gap:1.2em}
+.theme-sticker .pkg{background:#fff;border:.16em solid #16120f;border-radius:1.2em;box-shadow:.3em .34em 0 #16120f;padding:1.3em 1.1em 1.2em}
+.theme-sticker .pkg:nth-child(odd){transform:rotate(-1.1deg)}
+.theme-sticker .pkg:nth-child(even){transform:rotate(1deg)}
+.theme-sticker .pkg.is-hl{background:#ffdf3d;transform:rotate(0deg) scale(1.05);z-index:2;margin-block:-.2em;padding-top:1.5em}
+.theme-sticker .pkg-badge{position:absolute;top:-1em;inset-inline-end:-.5em;z-index:3;background:#ff6fae;border:.14em solid #16120f;border-radius:99em;padding:.3em .85em;font-family:"Bagel Fat One","Nunito","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial Rounded MT Bold,Arial,sans-serif;font-weight:400;font-size:.78em;line-height:1.1;transform:rotate(6deg);box-shadow:.15em .17em 0 #16120f;white-space:nowrap}
+.theme-sticker .pkg-name{font-family:"Bagel Fat One","Nunito","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial Rounded MT Bold,Arial,sans-serif;font-weight:400;font-size:1.5em;line-height:1.05}
+.theme-sticker .pkg-blurb{font-size:.84em;font-weight:700;line-height:1.35;margin-top:.4em;min-height:2.8em}
+.theme-sticker .pkg-price{margin-top:.8em;line-height:1.05}
+.theme-sticker .pkg-price .amt{font-family:"Bagel Fat One","Nunito","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial Rounded MT Bold,Arial,sans-serif;font-weight:400;font-size:2.5em;letter-spacing:-.01em;white-space:nowrap}
+.theme-sticker .pkg-price .cur{font-size:.55em;vertical-align:.75em;margin-inline-end:.06em}
+.theme-sticker .pkg-price .from{font-size:.8em;font-weight:900;margin-inline-end:.3em}
+.theme-sticker .pkg-price .unit{display:block;font-size:.8em;font-weight:900;margin-top:.3em}
+.theme-sticker .pkg-feat{margin-top:.9em;font-size:.86em;font-weight:700}
+.theme-sticker .pkg-feat li{padding-block:.25em;padding-inline-start:1.5em}
+.theme-sticker .pkg-feat li::before{content:"★";position:absolute;inset-inline-start:0;top:.22em;color:#ff6fae;-webkit-text-stroke:.05em #16120f;font-size:1.05em;line-height:1.1}
+.theme-sticker .pair{gap:1.5em}
+.theme-sticker .sec-services,.theme-sticker .sec-addons,.theme-sticker .sec-terms{border:.16em solid #16120f;border-radius:1.2em;box-shadow:.3em .34em 0 #16120f;padding:1em 1.2em 1.1em}
+.theme-sticker .sec-services{background:#fff}
+.theme-sticker .sec-addons{background:#8ff0c4}
+.theme-sticker .sec-terms{background:#d9c7ff}
+.theme-sticker .svc{padding:.42em 0;border-bottom:.12em dashed rgba(22,18,15,.5)}
+.theme-sticker .svc:last-child{border-bottom:0}
+.theme-sticker .svc-name{font-weight:800;font-size:.96em}
+.theme-sticker .svc-note{font-size:.76em;font-weight:700;opacity:.78;margin-top:.1em}
+.theme-sticker .svc-price .amt{font-family:"Bagel Fat One","Nunito","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial Rounded MT Bold,Arial,sans-serif;font-weight:400;font-size:1.25em}
+.theme-sticker .svc-price .cur{font-size:.8em}
+.theme-sticker .svc-price .unit,.theme-sticker .svc-price .from{font-size:.74em;font-weight:900}
+.theme-sticker .terms{gap:.9em 1.6em}
+.theme-sticker .term dt{display:inline-block;background:#16120f;color:#fff;font-size:.64em;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:.2em .7em;border-radius:99em;margin-bottom:.35em}
+.theme-sticker .term dd{font-size:.92em;font-weight:800;line-height:1.35}
+.theme-sticker .term-notes li{padding-block:.1em}
+.theme-sticker .card-foot{margin-top:1.5em;background:#16120f;color:#fff;border-radius:99em;padding:.8em 1.7em;gap:.3em 1.5em;font-size:.88em;font-weight:800;box-shadow:.25em .3em 0 #ff6fae}
+.theme-sticker .foot-h{font-family:"Bagel Fat One","Nunito","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP",Arial Rounded MT Bold,Arial,sans-serif;font-weight:400;font-size:1.25em;color:#ffdf3d;margin-inline-end:auto}
+.theme-sticker.fmt-compact{padding:2.3em 2.5em 2em}
+.theme-sticker.fmt-compact .pkg-blurb{min-height:0}
+.theme-sticker.orient-landscape{padding:1.6em 2.2em 1.5em}
+.theme-sticker.orient-landscape .card-head{display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:2em;margin-bottom:1.3em}
+.theme-sticker.orient-landscape .card-kicker{grid-column:1/-1;justify-self:start;margin-bottom:.5em}
+.theme-sticker.orient-landscape .card-title{font-size:2.8em}
+.theme-sticker.orient-landscape .card-doc{margin:0}
+.theme-sticker.fmt-compact .card-intro{display:none}
+.theme-sticker.orient-landscape .pkg{padding:1.1em 1em}
+.theme-sticker.orient-landscape .pkg-blurb{min-height:0}
+.theme-sticker.orient-landscape .sec-services,.theme-sticker.orient-landscape .sec-addons,.theme-sticker.orient-landscape .sec-terms{padding:.8em 1em .9em}
+
+</style>
+</head>
+<body>
+<article class="card theme-sticker fmt-compact orient-landscape" style="--w:1600px;--h:900px;--u:16px;--base:1.3;--pair:1.55fr 1fr;--lower:1.5fr 1fr 1.1fr">
+<header class="card-head"><p class="card-kicker" dir="auto">UGC creator</p><h1 class="card-title" dir="auto">Jules Wren-Okafor</h1>
+<p class="card-doc" dir="auto">Brand rates 2027</p><p class="card-intro" dir="auto">Honest, well-lit videos that look like a friend made them. Sample prices for a fictional creator.</p></header>
+<div class="card-body"><section class="sec sec-packages"><h2 class="sec-h"><span class="sec-no">01</span><span class="sec-t">Packages</span></h2><div class="pkgs" style="--n:3"><div class="pkg">
+<h3 class="pkg-name" dir="auto">Starter</h3>
+<p class="pkg-blurb" dir="auto">One clean clip to test the waters.</p><p class="pkg-price"><span class="amt" dir="auto"><span class="cur">$</span>280</span></p>
+<ul class="pkg-feat"><li dir="auto">1 video, up to 30 seconds</li><li dir="auto">Hook and captions</li><li dir="auto">Delivered in 5 days</li></ul></div>
+<div class="pkg is-hl">
+<p class="pkg-badge" dir="auto">Fan favourite</p><h3 class="pkg-name" dir="auto">Trio</h3>
+<p class="pkg-blurb" dir="auto">Three angles of the same product.</p><p class="pkg-price"><span class="amt" dir="auto"><span class="cur">$</span>720</span></p>
+<ul class="pkg-feat"><li dir="auto">3 videos, up to 30 seconds</li><li dir="auto">3 different hooks</li><li dir="auto">Raw footage included</li><li dir="auto">Delivered in 7 days</li></ul></div>
+<div class="pkg">
+<h3 class="pkg-name" dir="auto">Monthly</h3>
+<p class="pkg-blurb" dir="auto">A fresh batch every month.</p><p class="pkg-price"><span class="amt" dir="auto"><span class="cur">$</span>1,900</span> <span class="unit" dir="auto">per month</span></p>
+<ul class="pkg-feat"><li dir="auto">8 videos a month</li><li dir="auto">A shared content plan</li><li dir="auto">Priority turnaround</li></ul></div></div></section>
+<div class="pair"><section class="sec sec-services"><h2 class="sec-h"><span class="sec-no">02</span><span class="sec-t">Services</span></h2><ul class="svc-list"><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Unboxing video</span><span class="svc-note" dir="auto">Up to 45 seconds</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>340</span> <span class="unit" dir="auto">per video</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Talking-head review</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>380</span> <span class="unit" dir="auto">per video</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Photo set</span><span class="svc-note" dir="auto">10 product photos</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>220</span> <span class="unit" dir="auto">per set</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">Whitelisting</span><span class="svc-note" dir="auto">Run ads from my handle</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>150</span> <span class="unit" dir="auto">per month</span></span></li></ul></section><section class="sec sec-addons"><h2 class="sec-h"><span class="sec-no">03</span><span class="sec-t">Add-ons</span></h2><ul class="svc-list"><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Extra hook</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>45</span></span></li><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Usage rights</span><span class="svc-note" dir="auto">90 days of paid ads</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>120</span></span></li><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">Rush, 48 hours</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto"><span class="cur">$</span>90</span></span></li></ul></section></div>
+<section class="sec sec-terms"><h2 class="sec-h"><span class="sec-no">04</span><span class="sec-t">Terms</span></h2><dl class="terms"><div class="term term-deposit"><dt>Deposit</dt><dd dir="auto">50% up front, 50% on approval.</dd></div><div class="term term-revisions"><dt>Revisions</dt><dd dir="auto">One free re-edit per video.</dd></div><div class="term term-turnaround"><dt>Turnaround</dt><dd dir="auto">5 working days after your product arrives.</dd></div><div class="term term-valid"><dt>Valid until</dt><dd><time datetime="2027-09-30">30 September 2027</time></dd></div></dl></section></div>
+<footer class="card-foot"><span class="foot-h" dir="auto">Get in touch</span><span class="ct ct-email" dir="ltr">hi@jules-wren.example.com</span><span class="ct ct-web" dir="ltr">jules-wren.example.com</span><span class="ct ct-handle" dir="ltr">@jules.makes.example</span></footer>
+</article>
+<script>(function(){function over(b){return b.scrollHeight>b.clientHeight+1;}function fit(){var bad=0;document.querySelectorAll('.card').forEach(function(c){var b=c.querySelector('.card-body');var s=1.36;c.style.setProperty('--scale',String(s));while(b&&over(b)&&s>0.5){s=Math.round((s-0.02)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

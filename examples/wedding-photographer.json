@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/ratecard-md/main/schema/ratecard-md.schema.json",
+  "name": "Odette Brandvold",
+  "role": "Wedding photographer",
+  "title": "Rates for 2027",
+  "intro": "Quiet, unposed pictures of the day as it happens. Sample prices for a fictional studio.",
+  "currency": "GBP",
+  "locale": "en-GB",
+  "lang": "en-GB",
+  "theme": "noir",
+  "packages": [
+    {
+      "name": "Elopement",
+      "blurb": "A small day with a few guests.",
+      "price": 1450,
+      "features": ["Up to 4 hours", "150 edited images", "Online gallery for a year"]
+    },
+    {
+      "name": "Full day",
+      "blurb": "From the first dress fitting to the first dance.",
+      "price": 2900,
+      "badge": "Most booked",
+      "highlight": true,
+      "features": ["Up to 9 hours", "500 edited images", "Engagement session", "Online gallery for two years"]
+    },
+    {
+      "name": "Weekend",
+      "blurb": "Welcome dinner, ceremony and brunch.",
+      "price": 4600,
+      "features": ["Two days, up to 14 hours", "800 edited images", "Second photographer", "30-page album"]
+    }
+  ],
+  "services": [
+    { "name": "Engagement session", "note": "Two hours near home", "price": 320, "unit": "per session" },
+    { "name": "Second photographer", "price": 450, "unit": "per day" },
+    { "name": "Extra coverage", "price": 220, "unit": "per hour" },
+    { "name": "Linen-bound album", "note": "30 pages, 25 x 25 cm", "price": 390, "unit": "per album" }
+  ],
+  "addons": [
+    { "name": "Gallery in 5 days", "price": 180 },
+    { "name": "Printed box set", "note": "40 prints", "price": 140 },
+    { "name": "Travel beyond 50 miles", "price": 0.45, "unit": "per mile" }
+  ],
+  "terms": {
+    "deposit": "30% holds your date; the rest is due two weeks before.",
+    "revisions": "One round of retouching requests.",
+    "turnaround": "Sneak peek in 48 hours, full gallery in 6 weeks.",
+    "cancellation": "The deposit moves to a new date once, free of charge.",
+    "valid_until": "2027-06-30"
+  },
+  "contact": {
+    "email": "hello@odette-brandvold.example.com",
+    "phone": "07700 900142",
+    "web": "odette-brandvold.example.com",
+    "location": "Bristol and the West Country"
+  }
+}

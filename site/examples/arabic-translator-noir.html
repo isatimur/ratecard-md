@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ليلى الفارس · قائمة الأسعار</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Jost:wght@300;400;500&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+:root{--page-w:210mm;--page-h:297mm}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d6;min-height:100vh;display:flex;flex-wrap:wrap;gap:40px;justify-content:center;align-items:flex-start;padding:40px 16px}
+.card{position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;line-height:1.38;
+  font-size:calc(var(--u) * var(--base) * var(--scale, 1));box-shadow:0 1px 2px rgba(0,0,0,.08),0 14px 36px rgba(0,0,0,.14);overflow-wrap:anywhere}
+.card-head{flex:none}
+.card-body{flex:1 1 auto;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:1.6em}
+.card-foot{flex:none}
+.sec{min-width:0}
+.sec-no{display:none}
+.pkgs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:1em;align-items:stretch}
+.pkg{min-width:0;position:relative}
+.pkg-feat,.svc-list{list-style:none}
+.pkg-feat li{position:relative;padding-inline-start:1.3em}
+.pair{display:grid;grid-template-columns:var(--pair);gap:2em;align-items:start}
+.svc{display:flex;align-items:baseline;gap:.6em}
+.svc-main{flex:0 1 auto;min-width:0}
+.svc-name,.svc-note{display:block}
+.svc-dots{display:none}
+.svc-price{flex:none;margin-inline-start:auto;text-align:end;white-space:nowrap}
+.amt{unicode-bidi:isolate}
+.unit,.from{display:inline-block}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8em 2em}
+.term{min-width:0}
+.term-wide{grid-column:1/-1}
+.term ul{list-style:none}
+.card-foot{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3em 1.6em}
+.ct{unicode-bidi:isolate}
+.fmt-compact .svc-note,.fmt-compact .term-extra{display:none}
+.fmt-compact .pkg-feat li:nth-child(n+4){display:none}
+.fmt-compact .card-intro{display:none}
+.card:dir(rtl) *{letter-spacing:0!important;text-transform:none!important;font-style:normal!important}
+.orient-landscape .card-body{display:grid;grid-template-columns:var(--lower);grid-template-rows:auto auto;align-content:space-between;gap:1.3em 2.4em}
+.orient-landscape .sec-packages{grid-column:1/-1}
+.orient-landscape .pair{display:contents}
+.orient-landscape .terms{grid-template-columns:minmax(0,1fr)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+.preview .zoomed{zoom:.5}
+@media print{
+  html,body{width:var(--page-w);height:var(--page-h)}
+  body{background:none;padding:0;display:block;min-height:0}
+  .card{box-shadow:none}
+}
+
+.theme-noir{background:radial-gradient(80% 36% at 50% 0%,#2b2415 0,rgba(43,36,21,0) 78%),radial-gradient(70% 30% at 50% 100%,#1c170d 0,rgba(28,23,13,0) 80%),#0b0b0c;color:#ece6d6;font-family:"Cormorant Garamond","Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",Georgia,serif;font-variant-numeric:lining-nums;padding:3.4em 3.6em 3em}
+.theme-noir::before{content:"";position:absolute;inset:1.05em;border:.09em solid #c9a45c;pointer-events:none}
+.theme-noir::after{content:"";position:absolute;inset:1.45em;border:.045em solid rgba(201,164,92,.38);pointer-events:none}
+.theme-noir .card-head{text-align:center;margin-bottom:1.7em}
+.theme-noir .card-kicker{font-family:"Jost","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:400;font-size:.68em;letter-spacing:.46em;text-transform:uppercase;color:#c9a45c;margin-bottom:1.1em}
+.theme-noir .card-title{font-weight:500;font-size:3.55em;line-height:1;letter-spacing:.015em;color:#f6efdc}
+.theme-noir .card-doc{font-style:italic;font-weight:500;font-size:1.45em;color:#c9a45c;margin-top:.35em}
+.theme-noir .card-intro{font-style:italic;font-size:1.14em;line-height:1.45;color:#cdc5b0;max-width:32em;margin:.9em auto 0}
+.theme-noir .card-head::after{content:"";display:block;width:7em;height:.07em;margin:1.4em auto 0;background:linear-gradient(90deg,transparent,#c9a45c,transparent)}
+.theme-noir .card-body{gap:1.7em}
+.theme-noir .sec-h{display:flex;align-items:center;justify-content:center;gap:1.1em;font-family:"Jost","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:400;font-size:.66em;letter-spacing:.44em;text-transform:uppercase;color:#c9a45c;margin-bottom:1.3em}
+.theme-noir .sec-h::before,.theme-noir .sec-h::after{content:"";flex:1;border-top:.07em solid rgba(201,164,92,.38)}
+.theme-noir .pkgs{gap:1em;align-items:stretch}
+.theme-noir .pkg{text-align:center;border:.07em solid rgba(201,164,92,.38);background:rgba(255,255,255,.025);padding:1.5em 1em 1.3em}
+.theme-noir .pkg.is-hl{border:.09em solid #c9a45c;border-top:.4em solid #c9a45c;background:linear-gradient(180deg,rgba(201,164,92,.16),rgba(201,164,92,.03) 70%);margin-block:-.5em;padding-top:1.7em;box-shadow:0 0 2.6em rgba(201,164,92,.14)}
+.theme-noir .pkg-badge{display:inline-block;font-family:"Jost","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:500;font-size:.56em;letter-spacing:.3em;text-transform:uppercase;background:#c9a45c;color:#0b0b0c;padding:.55em 1em;margin-bottom:1.2em}
+.theme-noir .pkg-name{font-weight:600;font-size:1.55em;line-height:1.05;letter-spacing:.02em;color:#f6efdc}
+.theme-noir .pkg-blurb{font-style:italic;font-size:.98em;line-height:1.35;color:#a69f8c;margin-top:.5em;min-height:2.7em}
+.theme-noir .pkg-price{margin-top:.9em;line-height:1.05}
+.theme-noir .pkg-price .amt{display:inline-block;font-weight:600;font-size:2.7em;letter-spacing:-.01em;white-space:nowrap;background:linear-gradient(180deg,#f5e3ae 0%,#d3ad62 55%,#a98233 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.theme-noir .pkg-price .cur{font-size:.55em;vertical-align:.7em;margin-inline-end:.08em}
+.theme-noir .pkg-price .from,.theme-noir .pkg-price .unit{display:block;font-family:"Jost","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:400;font-size:.58em;letter-spacing:.26em;text-transform:uppercase;color:#a69f8c;margin-top:.7em}
+.theme-noir .pkg-price .from{margin:0 0 .3em}
+.theme-noir .pkg-feat{margin-top:1.1em;font-size:1em}
+.theme-noir .pkg-feat li{padding:.42em 0;border-top:.05em solid rgba(201,164,92,.25);padding-inline-start:0;font-size:.98em;line-height:1.3}
+.theme-noir .pair{gap:2.4em}
+.theme-noir .svc{padding:.5em 0;gap:.55em}
+.theme-noir .svc-name{font-weight:600;font-size:1.14em;color:#f6efdc}
+.theme-noir .svc-note{font-family:"Jost","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:300;font-size:.7em;letter-spacing:.04em;color:#a69f8c;margin-top:.2em}
+.theme-noir .svc-dots{display:block;flex:1 1 1em;min-width:.8em;border-bottom:.08em dotted rgba(201,164,92,.55);transform:translateY(-.3em)}
+.theme-noir .svc-price .amt{font-weight:600;font-size:1.3em;color:#c9a45c}
+.theme-noir .svc-price .cur{font-size:.8em}
+.theme-noir .svc-price .unit,.theme-noir .svc-price .from{font-family:"Jost","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-size:.56em;letter-spacing:.2em;text-transform:uppercase;color:#a69f8c}
+.theme-noir .terms{text-align:center;gap:1.1em 2em}
+.theme-noir .term dt{font-family:"Jost","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:400;font-size:.58em;letter-spacing:.36em;text-transform:uppercase;color:#c9a45c;margin-bottom:.4em}
+.theme-noir .term dd{font-size:1.08em;line-height:1.3;font-style:italic;color:#e6dfcb}
+.theme-noir .term-notes li{padding-block:.1em}
+.theme-noir .card-foot{margin-top:1.5em;justify-content:center;text-align:center;font-family:"Jost","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Helvetica Neue",Arial,sans-serif;font-weight:300;font-size:.74em;letter-spacing:.1em;gap:.5em 0;padding-top:1.3em;border-top:.06em solid rgba(201,164,92,.38)}
+.theme-noir .foot-h{width:100%;font-family:"Cormorant Garamond","Noto Serif","Noto Naskh Arabic","Noto Serif Hebrew","Noto Serif JP",Georgia,serif;font-style:italic;font-size:1.7em;letter-spacing:0;color:#c9a45c;margin-bottom:.1em}
+.theme-noir .ct+.ct::before{content:"◆";color:#c9a45c;font-size:.55em;margin-inline:1.6em;vertical-align:.18em}
+.theme-noir.fmt-compact{padding:3em 3.2em 2.7em}
+.theme-noir.fmt-compact .pkg-blurb{min-height:0}
+.theme-noir.fmt-compact .card-title{font-size:3.3em}
+.theme-noir.orient-landscape{padding:2.3em 3em 2em}
+.theme-noir.orient-landscape::before{inset:.8em}
+.theme-noir.orient-landscape::after{inset:1.1em}
+.theme-noir.orient-landscape .card-head{margin-bottom:1.1em}
+.theme-noir.orient-landscape .card-head::after{margin-top:.8em}
+.theme-noir.orient-landscape .card-kicker{margin-bottom:.5em}
+.theme-noir.orient-landscape .card-title{font-size:2.9em}
+.theme-noir.orient-landscape .card-doc{margin-top:.15em;font-size:1.25em}
+.theme-noir.orient-landscape .sec-h{margin-bottom:.9em}
+.theme-noir.orient-landscape .pkg{padding:1.1em .9em 1em}
+.theme-noir.orient-landscape .pkg-blurb{min-height:0}
+.theme-noir.orient-landscape .card-foot{padding-top:.8em;margin-top:1em}
+.theme-noir.orient-landscape .foot-h{width:auto;margin:0 1.4em 0 0;font-size:1.4em}
+
+</style>
+</head>
+<body>
+<article class="card theme-noir fmt-page orient-portrait" style="--w:210mm;--h:297mm;--u:2.1mm;--base:1.6;--pair:1.55fr 1fr;--lower:1.5fr 1fr 1.1fr">
+<header class="card-head"><p class="card-kicker" dir="auto">مترجمة مستقلة</p><h1 class="card-title" dir="auto">ليلى الفارس</h1>
+<p class="card-doc" dir="auto">قائمة الأسعار</p><p class="card-intro" dir="auto">ترجمة دقيقة بين العربية والإنجليزية. أسعار تجريبية لمترجمة خيالية.</p></header>
+<div class="card-body"><section class="sec sec-packages"><h2 class="sec-h"><span class="sec-no">01</span><span class="sec-t">الباقات</span></h2><div class="pkgs" style="--n:3"><div class="pkg">
+<h3 class="pkg-name" dir="auto">مستند قصير</h3>
+<p class="pkg-blurb" dir="auto">رسالة أو شهادة أو صفحة واحدة.</p><p class="pkg-price"><span class="amt" dir="auto">‏180 <span class="cur">د.إ.</span>‏</span></p>
+<ul class="pkg-feat"><li dir="auto">حتى ٥٠٠ كلمة</li><li dir="auto">مراجعة واحدة</li><li dir="auto">التسليم خلال يومين</li></ul></div>
+<div class="pkg is-hl">
+<p class="pkg-badge" dir="auto">الأكثر طلبا</p><h3 class="pkg-name" dir="auto">تقرير</h3>
+<p class="pkg-blurb" dir="auto">تقرير أو عرض تقديمي كامل.</p><p class="pkg-price"><span class="amt" dir="auto">‏650 <span class="cur">د.إ.</span>‏</span></p>
+<ul class="pkg-feat"><li dir="auto">حتى ٣٠٠٠ كلمة</li><li dir="auto">مراجعتان</li><li dir="auto">تدقيق لغوي</li><li dir="auto">التسليم خلال ٥ أيام</li></ul></div>
+<div class="pkg">
+<h3 class="pkg-name" dir="auto">كتاب</h3>
+<p class="pkg-blurb" dir="auto">مشروع طويل على مراحل.</p><p class="pkg-price"><span class="amt" dir="auto">‏4,200 <span class="cur">د.إ.</span>‏</span></p>
+<ul class="pkg-feat"><li dir="auto">حتى ٢٥ ألف كلمة</li><li dir="auto">تسليم كل فصل</li><li dir="auto">جلسة متابعة أسبوعية</li></ul></div></div></section>
+<div class="pair"><section class="sec sec-services"><h2 class="sec-h"><span class="sec-no">02</span><span class="sec-t">الخدمات</span></h2><ul class="svc-list"><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">ترجمة عامة</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">‏0.35 <span class="cur">د.إ.</span>‏</span> <span class="unit" dir="auto">للكلمة</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">ترجمة قانونية</span><span class="svc-note" dir="auto">مع ختم المترجم</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">‏0.55 <span class="cur">د.إ.</span>‏</span> <span class="unit" dir="auto">للكلمة</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">تدقيق لغوي</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">‏120 <span class="cur">د.إ.</span>‏</span> <span class="unit" dir="auto">للساعة</span></span></li><li class="svc"><span class="svc-main"><span class="svc-name" dir="auto">ترجمة فورية</span><span class="svc-note" dir="auto">اجتماع عن بعد</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">‏400 <span class="cur">د.إ.</span>‏</span> <span class="unit" dir="auto">للساعة</span></span></li></ul></section><section class="sec sec-addons"><h2 class="sec-h"><span class="sec-no">03</span><span class="sec-t">إضافات</span></h2><ul class="svc-list"><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">تسليم عاجل</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">‏100 <span class="cur">د.إ.</span>‏</span></span></li><li class="svc add"><span class="svc-main"><span class="svc-name" dir="auto">نسخة مطبوعة</span></span><span class="svc-dots" aria-hidden="true"></span><span class="svc-price"><span class="amt" dir="auto">‏60 <span class="cur">د.إ.</span>‏</span></span></li></ul></section></div>
+<section class="sec sec-terms"><h2 class="sec-h"><span class="sec-no">04</span><span class="sec-t">الشروط</span></h2><dl class="terms"><div class="term term-deposit"><dt>الدفعة المقدمة</dt><dd dir="auto">٥٠٪ عند بدء العمل.</dd></div><div class="term term-revisions"><dt>التعديلات</dt><dd dir="auto">تعديلان مجانيان.</dd></div><div class="term term-turnaround"><dt>مدة التسليم</dt><dd dir="auto">حسب حجم المستند.</dd></div><div class="term term-valid"><dt>صالحة حتى</dt><dd><time datetime="2027-08-31">31 أغسطس 2027</time></dd></div></dl></section></div>
+<footer class="card-foot"><span class="foot-h" dir="auto">تواصل معي</span><span class="ct ct-email" dir="ltr">layla@layla-alfares.example.com</span><span class="ct ct-phone" dir="ltr">050 555 0139</span><span class="ct ct-location" dir="auto">دبي</span></footer>
+</article>
+<script>(function(){function over(b){return b.scrollHeight>b.clientHeight+1;}function fit(){var bad=0;document.querySelectorAll('.card').forEach(function(c){var b=c.querySelector('.card-body');var s=1.36;c.style.setProperty('--scale',String(s));while(b&&over(b)&&s>0.5){s=Math.round((s-0.02)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&over(b))bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate Card · Turn a short JSON file into a rate card that makes your prices look considered.</title>
+<meta name="description" content="Turn a short JSON file into a rate card that makes your prices look considered. Packages, services, add-ons and terms, in five themes. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/ratecard-md/">
+<meta name="theme-color" content="#0b2723">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rate Card">
+<meta property="og:description" content="Turn a short JSON file into a rate card that makes your prices look considered.">
+<meta property="og:url" content="https://isatimur.github.io/ratecard-md/">
+<meta property="og:image" content="https://isatimur.github.io/ratecard-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Rate Card: three real rate cards in editorial, pastel and sticker themes beside the line: Turn a short JSON file into a rate card that makes your prices look considered.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="ratecard-md home"><i aria-hidden="true"></i>ratecard-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/ratecard-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Rate Card · open-source agent skill</p>
+        <h1>Turn a short JSON file into a rate card that makes your prices look <em>considered.</em></h1>
+        <p class="lead">Tell your coding agent your packages, services and terms. It writes the file and renders a page to print, a picture to post or a slide to present.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="#themes">See the five themes</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/ratecard-md</code></p>
+      </div>
+      <div class="fan">
+        <a class="f1" href="examples/freelance-copywriter-editorial.html"><img src="shots/editorial.jpg" width="1270" height="1797" alt="A rate card in the editorial theme: a heavy italic serif name, three package columns with one in black, and services with dotted leaders"></a>
+        <a class="f2" href="examples/ugc-creator-sticker.html"><img src="shots/sticker.jpg" width="1270" height="1797" alt="A rate card in the sticker theme: yellow outlined name on a sky-blue dotted ground and tilted white package cards"></a>
+        <a class="f3" href="examples/yoga-teacher-pastel.html"><img src="shots/pastel.jpg" width="1270" height="1797" alt="A rate card in the pastel theme: soft gradient background, rounded white package cards and one tier ringed in a pink and orange gradient"></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="pitch" aria-labelledby="pitch-title">
+    <div class="wrap">
+      <p class="eyebrow">What it does</p>
+      <h2 id="pitch-title">Your prices, set like a magazine page.</h2>
+      <p class="lead">Write packages, services, add-ons, terms and contact in one small JSON file. Get a page that looks designed, with the tier you want to sell highlighted.</p>
+      <ul class="facts">
+        <li><b>Packages in columns.</b> Up to four tiers, with one highlighted and a badge such as "Most booked".</li>
+        <li><b>Services with units.</b> Per hour, per day, per word, per project. You choose the unit.</li>
+        <li><b>Terms that read well.</b> Deposit, revisions, turnaround and a valid-until date.</li>
+        <li><b>Money done right.</b> Any currency, any locale: 1.200 € in Germany, R$ 640 in Brazil.</li>
+        <li><b>No dependencies.</b> One Node script. Playwright is optional, for PDF and PNG.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" class="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">Three steps. No design work.</h2>
+      <blockquote class="ask">“Make me a rate card. Three wedding packages, a few extras, 30% deposit.”</blockquote>
+      <ol class="steps">
+        <li>
+          <h3>Say what you charge</h3>
+          <p>The agent asks only for what is missing, then writes a small JSON file. It never invents a price.</p>
+<pre><code><span class="k">"packages"</span>: [{
+  <span class="k">"name"</span>: "Full day",
+  <span class="k">"price"</span>: 2900,
+  <span class="k">"highlight"</span>: true
+}]</code></pre>
+        </li>
+        <li>
+          <h3>Pick a look</h3>
+          <p>It shows your card in three themes side by side. You choose one. The prices do not change; the whole page does.</p>
+        </li>
+        <li>
+          <h3>Print, post or present</h3>
+          <p>Get A4 or Letter for print, a 1080 by 1350 picture for social, or a landscape slide. Text fits the page every time.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="formats" aria-labelledby="formats-title">
+    <div class="wrap">
+      <p class="eyebrow">Formats</p>
+      <h2 id="formats-title">One file, three places to use it.</h2>
+      <div class="formats-grid">
+        <figure>
+          <a href="examples/wedding-photographer-noir.html"><img src="shots/noir.jpg" width="1270" height="1797" loading="lazy" alt="An A4 rate card in the noir theme: black ground, thin gold frames, centred wedding photography packages in pounds"></a>
+          <figcaption><b>A4 or US Letter</b>One page, margins set, ready to print or save as PDF.</figcaption>
+        </figure>
+        <div class="stack">
+          <figure>
+            <a href="examples/ugc-creator-social.html"><img src="shots/social.jpg" width="1728" height="2160" loading="lazy" alt="The same style as a 1080 by 1350 social image: bold type, three packages and short lists, sized to read on a phone"></a>
+            <figcaption><b>1080 × 1350 social image</b>Bigger type and shorter lists. Export a PNG with <code>png</code>.</figcaption>
+          </figure>
+        </div>
+        <figure class="wide">
+          <a href="examples/wedding-photographer-slide.html"><img src="shots/slide.jpg" width="2560" height="1440" loading="lazy" alt="A landscape 16 by 9 slide in the noir theme: three packages across the top and services, add-ons and terms in three columns below"></a>
+          <figcaption><b>16:9 slide</b>Packages on top, services, add-ons and terms below. Drop it into any deck.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" class="themes-sec" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="eyebrow">Themes</p>
+      <h2 id="themes-title">Five looks. Each one has its own type.</h2>
+      <p class="lead">Every image is real output from the engine. Open one to see the page itself.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/freelance-copywriter-editorial.html"><img src="shots/editorial.jpg" width="1270" height="1797" loading="lazy" alt="Editorial theme: heavy italic serif headline, hairline rules and one red accent"></a>
+          <figcaption><b>editorial</b>A magazine page. Italic serif, one red, a black tier.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/yoga-teacher-pastel.html"><img src="shots/pastel.jpg" width="1270" height="1797" loading="lazy" alt="Pastel theme: soft gradient wash with rounded white panels, in Portuguese and Brazilian reais"></a>
+          <figcaption><b>pastel</b>A creator look. Gradient wash, rounded panels.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/recording-studio-blueprint.html"><img src="shots/blueprint.jpg" width="1270" height="1797" loading="lazy" alt="Blueprint theme: a black and white drawing sheet with boxed cells and lettered tiers, in German and euros"></a>
+          <figcaption><b>blueprint</b>Architectural mono. A drawing sheet for your prices.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/wedding-photographer-noir.html"><img src="shots/noir.jpg" width="1270" height="1797" loading="lazy" alt="Noir theme: black ground, gold frames and a tall serif for names and prices"></a>
+          <figcaption><b>noir</b>Black and gold. Centred, quiet, expensive.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/ugc-creator-sticker.html"><img src="shots/sticker.jpg" width="1270" height="1797" loading="lazy" alt="Sticker theme: thick outlines, hard shadows and tilted panels on a sky-blue dotted ground"></a>
+          <figcaption><b>sticker</b>Loud and happy. Outlines, hard shadows, one yellow tier.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="world-title">
+    <div class="wrap world">
+      <div>
+        <p class="eyebrow">Any language, any currency</p>
+        <h2 id="world-title">Prices that read right at home.</h2>
+        <ul>
+          <li><b>Currency and locale.</b> Set <code>currency</code> and <code>locale</code>. Separators, symbols and dates follow.</li>
+          <li><b>Your words.</b> Override the fixed labels, such as "Pakete" or "Condições".</li>
+          <li><b>Right to left.</b> Arabic, Hebrew, Persian and Urdu set the whole page right to left.</li>
+          <li><b>Safe by design.</b> All text is escaped. Nothing you type can run.</li>
+        </ul>
+      </div>
+      <img src="shots/arabic.jpg" width="1270" height="1797" loading="lazy" alt="A rate card for a fictional Arabic translator, set right to left in the editorial theme, with prices in dirhams">
+    </div>
+  </section>
+
+  <section id="examples" class="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="eyebrow">Examples</p>
+      <h2 id="examples-title">Six sample cards.</h2>
+      <p class="lead">All names, businesses and prices are made up.</p>
+      <ul class="ex-list">
+        <li><span class="who">Wedding photographer</span><span class="what">GBP · noir</span><span class="links"><a href="examples/wedding-photographer-noir.html">A4</a><a href="examples/wedding-photographer-social.html">Social</a><a href="examples/wedding-photographer-slide.html">Slide</a></span></li>
+        <li><span class="who">Freelance copywriter</span><span class="what">USD · editorial</span><span class="links"><a href="examples/freelance-copywriter-editorial.html">A4</a><a href="examples/freelance-copywriter-social.html">Social</a><a href="examples/freelance-copywriter-slide.html">Slide</a></span></li>
+        <li><span class="who">Recording studio</span><span class="what">EUR, in German · blueprint</span><span class="links"><a href="examples/recording-studio-blueprint.html">A4</a><a href="examples/recording-studio-social.html">Social</a><a href="examples/recording-studio-slide.html">Slide</a></span></li>
+        <li><span class="who">Yoga teacher</span><span class="what">BRL, in Portuguese · pastel</span><span class="links"><a href="examples/yoga-teacher-pastel.html">A4</a><a href="examples/yoga-teacher-social.html">Social</a><a href="examples/yoga-teacher-slide.html">Slide</a></span></li>
+        <li><span class="who">UGC creator</span><span class="what">AUD · sticker</span><span class="links"><a href="examples/ugc-creator-sticker.html">A4</a><a href="examples/ugc-creator-social.html">Social</a><a href="examples/ugc-creator-slide.html">Slide</a></span></li>
+        <li><span class="who">Arabic translator</span><span class="what">AED, right to left · editorial</span><span class="links"><a href="examples/arabic-translator-editorial.html">A4</a><a href="examples/arabic-translator-social.html">Social</a><a href="examples/arabic-translator-slide.html">Slide</a></span></li>
+      </ul>
+      <p class="note">Every example page also exists in all five themes, for example <a href="examples/ugc-creator-noir.html">the UGC card in noir</a>.</p>
+    </div>
+  </section>
+
+  <section id="install" class="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="eyebrow">Install</p>
+      <h2 id="install-title">Add it to your agent.</h2>
+      <div class="boxes">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/ratecard-md
+/plugin install ratecard-md@ratecard-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/ratecard-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/ratecard-md render rates.json --paper social --out rates.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <a class="wordmark" href="./"><i aria-hidden="true"></i>ratecard-md</a>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/ratecard-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

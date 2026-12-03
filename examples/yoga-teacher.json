@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/ratecard-md/main/schema/ratecard-md.schema.json",
+  "name": "Aurea Tavorra",
+  "role": "Professora de yoga",
+  "title": "Tabela de valores",
+  "intro": "Aulas lentas, respiração longa e tempo para ficar. Valores de exemplo para uma professora fictícia.",
+  "currency": "BRL",
+  "locale": "pt-BR",
+  "lang": "pt-BR",
+  "theme": "pastel",
+  "labels": {
+    "rate_card": "Tabela de valores",
+    "packages": "Pacotes",
+    "services": "Serviços",
+    "addons": "Extras",
+    "terms": "Condições",
+    "contact": "Vamos praticar?",
+    "from": "a partir de",
+    "deposit": "Sinal",
+    "revisions": "Remarcações",
+    "turnaround": "Início",
+    "payment": "Pagamento",
+    "cancellation": "Cancelamento",
+    "valid_until": "Válido até",
+    "notes": "Observações"
+  },
+  "packages": [
+    {
+      "name": "Aula avulsa",
+      "blurb": "Para experimentar sem compromisso.",
+      "price": 90,
+      "unit": "por aula",
+      "features": ["60 minutos", "Tapete e bloco emprestados", "Turma de até 8 pessoas"]
+    },
+    {
+      "name": "Mensal",
+      "blurb": "Duas aulas por semana, todo mês.",
+      "price": 640,
+      "unit": "por mês",
+      "badge": "Preferido",
+      "highlight": true,
+      "features": ["8 aulas por mês", "Remarcação sem custo", "Roda de respiração aos sábados", "Playlist da aula"]
+    },
+    {
+      "name": "Trimestral",
+      "blurb": "Três meses para criar o hábito.",
+      "price": 1680,
+      "unit": "por trimestre",
+      "features": ["24 aulas", "Uma aula particular", "Guia de práticas em casa"]
+    }
+  ],
+  "services": [
+    { "name": "Aula particular", "note": "Em casa ou on-line", "price": 220, "unit": "por aula" },
+    { "name": "Aula para casal ou dupla", "price": 280, "unit": "por aula" },
+    { "name": "Yoga na empresa", "note": "Turma de até 15 pessoas", "price": 450, "unit": "por aula" },
+    { "name": "Retiro de um dia", "price": 390, "unit": "por pessoa" }
+  ],
+  "addons": [
+    { "name": "Sessão de meditação", "price": 70 },
+    { "name": "Óleos e incenso", "price": 45 },
+    { "name": "Deslocamento", "price": 40, "unit": "por visita" }
+  ],
+  "terms": {
+    "deposit": "Pague 30% para reservar a vaga.",
+    "revisions": "Remarque até 12 horas antes.",
+    "turnaround": "As aulas começam na semana seguinte.",
+    "payment": "Pix ou cartão, no primeiro dia do mês.",
+    "valid_until": "2027-03-31"
+  },
+  "contact": {
+    "email": "ola@aurea-tavorra.example.com.br",
+    "phone": "(11) 5550-0128",
+    "handle": "@aurea.example",
+    "location": "São Paulo e on-line"
+  }
+}
