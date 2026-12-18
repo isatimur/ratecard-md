@@ -113,3 +113,11 @@ Tell the user the output path, the theme, the paper, and any warnings. Keep it s
 - **Fonts look plain offline.** Themes load Google Fonts. Without a network they fall back to local fonts. `--no-webfonts` skips the font link on purpose.
 - **An extra blank page prints.** Set margins to "None" and scale to 100%.
 - **A price shows the wrong symbol or separators.** Set `currency` and `locale`.
+
+## Related skills
+
+When the job grows past ratecard-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/ratecard-md.
+
+- `proposal-md`, when a client wants a proposal from the rates: `/plugin install proposal-md@artifacts`
+- `invoice-md`, when the rates go onto an invoice: `/plugin install invoice-md@artifacts`
+- `onepager-md`, when the rates sit next to a one-page sales sheet: `/plugin install onepager-md@artifacts`
